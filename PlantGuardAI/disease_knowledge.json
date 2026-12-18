@@ -1,0 +1,101 @@
+{
+  "Apple___Apple_scab": {
+    "plant_name": "Apple (Malus domestica)",
+    "disease_name": "Apple Scab",
+    "status": "Diseased",
+    "pathogen": "Venturia inaequalis (Fungus)",
+    "description": "Apple scab is a common fungal disease caused by Venturia inaequalis. It manifests as olive-green to dark brown velvety lesions on leaves and fruit, which can cause premature defoliation and reduced crop quality.",
+    "treatment": [
+      "Remove and dispose of heavily infected leaves and fallen leaf litter to reduce overwintering spores.",
+      "Apply an appropriate protectant fungicide (such as captan, sulfur, or copper-based formulations) following local agricultural label rates.",
+      "Prune dense canopy branches to improve air circulation and speed up leaf drying after rain."
+    ],
+    "prevention": [
+      "Plant scab-resistant apple cultivars when establishing new trees.",
+      "Rake and compost or destroy fallen leaves in autumn to break the fungal lifecycle.",
+      "Water at the root zone in the morning rather than using overhead irrigation."
+    ]
+  },
+  "Apple___healthy": {
+    "plant_name": "Apple (Malus domestica)",
+    "disease_name": "None (Healthy Leaf)",
+    "status": "Healthy",
+    "pathogen": "None detected",
+    "description": "The analyzed apple leaf displays uniform chlorophyll coloration, intact margins, and normal venation with no visible fungal lesions, necrotic spots, or chlorotic halos.",
+    "treatment": [
+      "No curative treatment is required because no disease symptoms were detected.",
+      "Continue routine visual monitoring of both upper and lower leaf surfaces every 1 to 2 weeks."
+    ],
+    "prevention": [
+      "Maintain balanced orchard fertilization and consistent soil moisture.",
+      "Prune annually during dormancy to keep airflow open through the canopy.",
+      "Sanitize pruning tools between trees to prevent accidental pathogen transfer."
+    ]
+  },
+  "Potato___Late_blight": {
+    "plant_name": "Potato (Solanum tuberosum)",
+    "disease_name": "Late Blight",
+    "status": "Diseased",
+    "pathogen": "Phytophthora infestans (Oomycete)",
+    "description": "Late blight is a destructive water-mold disease caused by Phytophthora infestans. Leaves develop irregular dark brown to purplish-black water-soaked lesions, often bordered by a pale green halo and white spore growth on the underside in humid weather.",
+    "treatment": [
+      "Isolate and remove severely infected plants promptly to prevent rapid airborne spore spread.",
+      "Apply targeted oomycete fungicides (e.g., copper-based sprays or systemic blight fungicides approved in your region) before wet weather.",
+      "Avoid harvesting tubers while infected foliage is still green; wait until vines are fully dead."
+    ],
+    "prevention": [
+      "Use certified disease-free seed potatoes and destroy volunteer potato plants.",
+      "Ensure generous spacing between rows for rapid morning dew evaporation.",
+      "Rotate solanaceous crops (potato, tomato) on a 3- to 4-year cycle."
+    ]
+  },
+  "Potato___healthy": {
+    "plant_name": "Potato (Solanum tuberosum)",
+    "disease_name": "None (Healthy Leaf)",
+    "status": "Healthy",
+    "pathogen": "None detected",
+    "description": "The potato leaflet exhibits vibrant, even green pigmentation without water-soaked patches, concentric target rings, or marginal necrosis.",
+    "treatment": [
+      "No chemical or biological intervention is needed at this time.",
+      "Inspect lower canopy foliage periodically, especially during cool, damp weather."
+    ],
+    "prevention": [
+      "Hill soil around stems to protect developing tubers from light and surface spores.",
+      "Irrigate at soil level early in the day so foliage dries before evening.",
+      "Keep fields free of solanaceous weeds that can harbor blight pathogens."
+    ]
+  },
+  "Tomato___Early_blight": {
+    "plant_name": "Tomato (Solanum lycopersicum)",
+    "disease_name": "Early Blight",
+    "status": "Diseased",
+    "pathogen": "Alternaria solani (Fungus)",
+    "description": "Early blight is caused by the fungus Alternaria solani. It typically starts on older lower leaves as dark brown circular spots containing characteristic concentric target-like rings, often surrounded by yellowing tissue.",
+    "treatment": [
+      "Prune off affected lower leaves using clean shears and discard them away from garden beds.",
+      "Apply a recommended fungicide such as chlorothalonil, copper hydroxide, or Bacillus subtilis biofungicide at early onset.",
+      "Add clean organic mulch around the plant base to block soil-borne spores from splashing onto leaves."
+    ],
+    "prevention": [
+      "Stake or cage tomato plants to keep foliage elevated off the soil.",
+      "Water strictly at the base using drip irrigation or a watering can.",
+      "Practice crop rotation and avoid planting tomatoes where potatoes or peppers grew the prior season."
+    ]
+  },
+  "Tomato___healthy": {
+    "plant_name": "Tomato (Solanum lycopersicum)",
+    "disease_name": "None (Healthy Leaf)",
+    "status": "Healthy",
+    "pathogen": "None detected",
+    "description": "The tomato leaf shows consistent healthy green tissue, crisp serrated edges, and normal surface texture with no signs of Alternaria concentric lesions or blight.",
+    "treatment": [
+      "No disease treatment is necessary.",
+      "Continue standard cultural care and inspect lower leaves weekly as fruits mature."
+    ],
+    "prevention": [
+      "Provide adequate spacing (45–60 cm) between plants to reduce canopy humidity.",
+      "Mulch around the base to maintain even soil moisture and prevent soil splash.",
+      "Remove lower suckers and yellowing senescent leaves near the soil line."
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://github.com/spMohanty/PlantVillage-Dataset (raw/color)",
+  "images_per_class": 150,
+  "train_ratio": 0.8,
+  "classes": {
+    "Apple___Apple_scab": {
+      "total_available_in_api": 630,
+      "downloaded": 150,
+      "train": 120,
+      "val": 30
+    },
+    "Apple___healthy": {
+      "total_available_in_api": 1000,
+      "downloaded": 150,
+      "train": 120,
+      "val": 30
+    },
+    "Potato___Late_blight": {
+      "total_available_in_api": 1000,
+      "downloaded": 150,
+      "train": 120,
+      "val": 30
+    },
+    "Potato___healthy": {
+      "total_available_in_api": 152,
+      "downloaded": 150,
+      "train": 120,
+      "val": 30
+    },
+    "Tomato___Early_blight": {
+      "total_available_in_api": 1000,
+      "downloaded": 150,
+      "train": 120,
+      "val": 30
+    },
+    "Tomato___healthy": {
+      "total_available_in_api": 1000,
+      "downloaded": 150,
+      "train": 120,
+      "val": 30
+    }
+  }
+}

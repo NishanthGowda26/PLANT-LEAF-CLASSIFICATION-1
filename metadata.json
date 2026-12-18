@@ -1,0 +1,6 @@
+{
+  "name": "PlantGuard AI",
+  "description": "AI-powered plant leaf disease classification system using MobileNetV2 transfer learning on the PlantVillage dataset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
